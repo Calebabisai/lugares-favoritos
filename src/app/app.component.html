@@ -1,0 +1,18 @@
+@if (error()) {
+<app-error-modal title="Ocurrio un error" [mensaje]="error()"></app-error-modal>
+}
+
+<header>
+  <img src="logo.png" alt="Globo estilizado" />
+  <h1>SelectorDeLugares</h1>
+  <p>
+    Crea tu colección personal de lugares que te gustaría visitar o que has
+    visitado.
+  </p>
+</header>
+
+<main>
+  <app-lugares-disponibles />
+
+  <app-lugares-usuario />
+</main>
